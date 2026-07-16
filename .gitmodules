@@ -1,0 +1,3 @@
+[submodule "large-scale-magnetic-mapping"]
+	path = large-scale-magnetic-mapping
+	url = https://github.com/CEA-LIST/large-scale-magnetic-mapping

@@ -1,0 +1,23 @@
+{
+ "name": "simu3d_batch",
+ "n_train": 1000,
+ "n_test": 9261,
+ "noise_seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "noise_sd_uT": 0.1,
+ "noise_var_uT2": 0.01,
+ "norm_length_m": 1.0,
+ "norm_field_scale_uT": 1.0,
+ "field_offset": "zero",
+ "note": "Batch (Table III) protocol: 80/20 split of the 1000 training rows with sklearn train_test_split(test_size=0.2, random_state=42), 800 rows used for training; test = noise-free grid in test.csv"
+}

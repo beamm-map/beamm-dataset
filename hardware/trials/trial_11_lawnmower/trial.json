@@ -1,0 +1,6 @@
+{"trial": 11, "block": 4, "path": "lawnmower", "path_csv": "/home/user/beamm_experiments/ros/beamm_ros/paths/lawnmower.csv", "mapper_seed": 1470950747
+,
+ "noise_var": 0.005, "norm_length": 0.5, "norm_field_scale": 27.0,
+ "heading_convention": "flip_body_y", "hard_iron_body_uT": "-0.30,1.23", "batch_size": 200, "sample_rate_hz": 5.0,
+ "linear_velocity": 0.1, "robot_namespace": "raph", "commit": "bf539afa94c27dab359fa31459c8855fda59168f",
+ "uncommitted_files": 1, "constants_file": "/home/user/beamm_experiments/ros/campaign/hardware_constants.env", "start_local": "2026-11-17T09:40:55-05:00", "host": "ubuntu"}

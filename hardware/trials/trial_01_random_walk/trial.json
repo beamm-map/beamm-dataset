@@ -1,0 +1,6 @@
+{"trial": 1, "block": 1, "path": "random_walk", "path_csv": "/home/user/beamm_experiments/ros/beamm_ros/paths/random_walk.csv", "mapper_seed": 921642857
+,
+ "noise_var": 0.005, "norm_length": 0.5, "norm_field_scale": 27.0,
+ "heading_convention": "flip_body_y", "hard_iron_body_uT": "-0.30,1.23", "batch_size": 200, "sample_rate_hz": 5.0,
+ "linear_velocity": 0.1, "robot_namespace": "raph", "commit": "4f873d7aabb777992eb3cb74e8c642cd385f9fe6",
+ "uncommitted_files": 0, "constants_file": "/home/user/beamm_experiments/ros/campaign/hardware_constants.env", "start_local": "2026-11-16T12:07:07-05:00", "host": "ubuntu"}

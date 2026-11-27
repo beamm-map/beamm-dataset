@@ -1,0 +1,39 @@
+# Pre-specified exclusions (fixed 2026-11-16, before trial 1; never drop a trial silently, repeat it as a new plan.csv row):
+#   mocap dropout: gap > 1.0 s in /raph/enu/pose; robot outside the mocap volume: |x| > 3.2 m or |y| > 1.95 m;
+#   node or follower crash; curl-check failure (the node stops itself).
+# Post-trial checks: grep -c '"overrun": true' node/updates.jsonl must be 0; samples ~ elapsed s x 5. Note the Orin power mode (MAXN_SUPER) in notes.
+trial,date,start_local,operator,path,mapper_seed,bag,out_dir,status,exclusion_reason,notes
+1,2026-11-16,12:07:07,user,random_walk,921642857
+,/home/user/beamm_campaign/trials/trial_01_random_walk/bag,/home/user/beamm_campaign/trials/trial_01_random_walk,ok,"Data looks good",MAXN_SUPER
+2,2026-11-16,13:17:35,user,lawnmower,214162315
+,/home/user/beamm_campaign/trials/trial_02_lawnmower/bag,/home/user/beamm_campaign/trials/trial_02_lawnmower,ok,"Data looks good",MAXN_SUPER
+3,2026-11-16,13:41:51,user,spiral,2131183823
+,/home/user/beamm_campaign/trials/trial_03_spiral/bag,/home/user/beamm_campaign/trials/trial_03_spiral,ok,"Data looks good",MAXN_SUPER
+4,2026-11-16,14:08:51,user,spiral,1901485849
+,/home/user/beamm_campaign/trials/trial_04_spiral/bag,/home/user/beamm_campaign/trials/trial_04_spiral,ok,"Data looks good",MAXN_SUPER
+5,2026-11-16,14:29:02,user,random_walk,232125362
+,/home/user/beamm_campaign/trials/trial_05_random_walk/bag,/home/user/beamm_campaign/trials/trial_05_random_walk,started,ok,"Data looks good",MAXN_SUPER
+6,2026-11-16,14:46:53,user,lawnmower,262006163
+,/home/user/beamm_campaign/trials/trial_06_lawnmower/bag,/home/user/beamm_campaign/trials/trial_06_lawnmower,ok,"Data looks good",MAXN_SUPER
+7,2026-11-16,15:02:19,user,lawnmower,1634037102
+,/home/user/beamm_campaign/trials/trial_07_lawnmower/bag,/home/user/beamm_campaign/trials/trial_07_lawnmower,ok,"Data looks good",MAXN_SUPER
+8,2026-11-16,15:17:33,user,spiral,688460942
+,/home/user/beamm_campaign/trials/trial_08_spiral/bag,/home/user/beamm_campaign/trials/trial_08_spiral,ok,"Data looks good",MAXN_SUPER
+9,2026-11-16,15:39:30,user,random_walk,1494270924
+,/home/user/beamm_campaign/trials/trial_09_random_walk/bag,/home/user/beamm_campaign/trials/trial_09_random_walk,ok,"Data looks good",MAXN_SUPER
+10,2026-11-17,09:24:57,user,random_walk,275068593
+,/home/user/beamm_campaign/trials/trial_10_random_walk/bag,/home/user/beamm_campaign/trials/trial_10_random_walk,FAILED,"Driver Died",MAXN_SUPER
+11,2026-11-17,09:40:56,user,lawnmower,1470950747
+,/home/user/beamm_campaign/trials/trial_11_lawnmower/bag,/home/user/beamm_campaign/trials/trial_11_lawnmower,ok,"Data looks good",MAXN_SUPER
+12,2026-11-17,09:57:27,user,spiral,669908078
+,/home/user/beamm_campaign/trials/trial_12_spiral/bag,/home/user/beamm_campaign/trials/trial_12_spiral,ok,"Data looks good",MAXN_SUPER
+13,2026-11-17,10:17:18,user,spiral,1290864440
+,/home/user/beamm_campaign/trials/trial_13_spiral/bag,/home/user/beamm_campaign/trials/trial_13_spiral,ok,"Data looks good",MAXN_SUPER
+14,2026-11-17,10:41:48,user,lawnmower,860276535
+,/home/user/beamm_campaign/trials/trial_14_lawnmower/bag,/home/user/beamm_campaign/trials/trial_14_lawnmower,ok,"Data looks good",MAXN_SUPER
+15,2026-11-17,10:56:18,user,random_walk,894421581
+,/home/user/beamm_campaign/trials/trial_15_random_walk/bag,/home/user/beamm_campaign/trials/trial_15_random_walk,FAILED,"Driver Died",MAXN_SUPER
+10,2026-11-17,13:13:55,user,random_walk,275068593
+,/home/user/beamm_campaign/trials/trial_10_random_walk/bag,/home/user/beamm_campaign/trials/trial_10_random_walk,started,,
+15,2026-11-17,13:28:25,user,random_walk,894421581
+,/home/user/beamm_campaign/trials/trial_15_random_walk/bag,/home/user/beamm_campaign/trials/trial_15_random_walk,started,,

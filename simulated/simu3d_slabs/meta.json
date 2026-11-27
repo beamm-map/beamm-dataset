@@ -1,0 +1,24 @@
+{
+ "name": "simu3d_slabs",
+ "n_train": 1000,
+ "n_test": 9261,
+ "n_batches": 5,
+ "noise_seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "noise_sd_uT": 0.1,
+ "noise_var_uT2": 0.01,
+ "norm_length_m": 1.0,
+ "norm_field_scale_uT": 1.0,
+ "field_offset": "zero",
+ "note": "Simu3D training rows sorted along x into 5 slabs; test grid region assigned by x"
+}
